@@ -1,0 +1,1 @@
+Please make sure your /writecommand command abides by the TOS 😄
